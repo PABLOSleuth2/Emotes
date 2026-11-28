@@ -143,6 +143,21 @@
 		["speed"] = 1,
 		["musicspeed"] = 0.8
 	},
+	["come back and back"] = {
+		name = "[😻] Come back and back",
+		id = 79280618149696,
+		idr6 = 123123910694435,
+		color = Color3.fromRGB(0, 255, 247),
+		music = "rbxassetid://" .. 108802259059085,
+		music2 = "rbxassetid://" .. 135786443602261,
+		timeposition = 2,
+		endposition = 16.2,
+		New = true,
+		SecondMusic = true,
+		categoryid = 2,
+		speed = 1,
+		musicspeed = 0.8,
+	},
 	["Ela peida dance"] = {
 		["name"] = "[💀] Ela peida dance",
 		["id"] = 109151678265605,
