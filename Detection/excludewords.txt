@@ -43,6 +43,7 @@
 	"tell", "ask", "wait", "stop", "start", "open",
 	"close", "read", "write", "run", "walk", "eat",
 	"drink", "sleep", "buy", "sell", "pay", "send",
+	"assume", "assuming",
 
 	"привет", "здравствуй", "здравствуйте", "пока",
 	"до свидания", "да", "нет", "не", "ну", "ок",
