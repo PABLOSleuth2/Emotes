@@ -31,7 +31,7 @@
 	"hooker", "prostitute", "hentai", "erotic",
 	"anal", "fellatio", "cunnilingus", "retarded", "dumbfuck", "fuckboy", "fuckgirl",
 	"incel", "simp", "degenerate", "pervert",
-	"creep", "scumbag", "trashbag",
+	"creep", "scumbag", "trashbag", "nazi", "fascism", "swastika"
 
 	"anjing", "anjir", "anjay", "asu",
 	"bangsat", "bajingan", "brengsek", "kampret",
