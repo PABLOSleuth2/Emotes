@@ -11,7 +11,7 @@
 
 	"fuck", "fucking", "fucker", "fucked", "shit", "shitty", "bitch",
 	"bastard", "asshole", "dick", "cock", "pussy", "slut", "whore",
-	"cunt", "nigger", "nigga", "faggot", "retard", "porn", "sex", "hitler", "ass", "kkk", "Ku Klux Klan", "Klux", "Klan", "hoe",
+	"cunt", "nigger", "nigga", "faggot", "retard", "porn", "sex", "hitler", "ass", "Ku Klux Klan", "Klux", "Klan", "hoe",
 	"mf", "sybau", "syfm", "vagina", "skank", "thot", "hoe", "horny", "blowjob",
 	"handjob", "dildo", "orgasm", "penis",
 	"testicles", "boobs", "tits", "jerkoff",
