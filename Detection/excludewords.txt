@@ -1,4 +1,4 @@
-"hi", "hello", "hey", "yo", "sup", "bye", "goodbye",
+"hi", "hello", "hey", "yo", "sup", "bye", "goodbye", "wassup",
 	"welcome", "please", "thanks", "thank", "thankyou",
 	"sorry", "welcome", "congrats", "congratulations",
 	"ok", "okay", "yes", "no", "yeah", "yep", "nope",
