@@ -41,7 +41,7 @@
 	"want", "need", "like", "love", "help", "use",
 	"try", "find", "keep", "put", "say", "said",
 	"tell", "ask", "wait", "stop", "start", "open",
-	"close", "read", "write", "run", "walk", "eat",
+	"close", "read", "write", "run", "walk", "eat", “class”, “classes”,
 	"drink", "sleep", "buy", "sell", "pay", "send",
 	"assume", "assuming",
 
