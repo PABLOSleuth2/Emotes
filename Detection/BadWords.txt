@@ -66,7 +66,7 @@
 	"hooker", "prostitute", "hentai", "erotic",
 	"anal", "fellatio", "cunnilingus", "retarded", "dumbfuck", "fuckboy", "fuckgirl",
 	"incel", "simp", "degenerate", "pervert",
-	"creep", "scumbag", "trashbag", "nazi", "fascism", "swastika", "pedo", "pedophile"
+	"creep", "scumbag", "trashbag", "nazi", "fascism", "swastika", "pedo", "pedophile", "🍆", "🍑", "🥵", "💦", "fuh",
 
 	"anjing", "anjir", "anjay", "asu",
 	"bangsat", "bajingan", "brengsek", "kampret",
@@ -87,6 +87,7 @@
 	"memekan", "pornografi", "mesum", "cabul",
 	"cabulin", "crot", "ewe", "ngewe",
 	"bokep", "pelakor", "perebut", "discord", "youtube", "instagram", "tiktok", "facebook", "twitter", "telegram",
+	
 
 	"كس", "كسمك", "كسختك", "كس امك",
 	"طيز", "زب", "زبي", "زبر",
